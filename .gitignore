@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+*.safetensors
+*.bin
+*.pt
+*.wav
+*.mp3
+*.m4a
+# data, weights and logs live on Hugging Face, never in git
+data/*.jsonl
+data/*.parquet
+training/data/
+training/checkpoints/

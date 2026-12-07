@@ -1,0 +1,9 @@
+# examples/
+transformers>=4.40
+torch
+sentencepiece
+librosa
+numpy
+av            # optional: reads M4A/AAC/3GP recordings (phone audio)
+# hf_publish/
+huggingface_hub>=0.24

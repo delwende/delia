@@ -1,0 +1,6 @@
+transformers>=4.44
+torch
+sentencepiece
+accelerate
+datasets
+sacrebleu
